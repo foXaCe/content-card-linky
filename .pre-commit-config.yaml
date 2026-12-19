@@ -25,7 +25,7 @@ repos:
         additional_dependencies:
           - eslint@10.17.0
           - typescript@6.0.3
-          - typescript-eslint@8.75.0
+          - typescript-eslint@8.76.0
 
       - id: prettier
         name: prettier
@@ -33,7 +33,7 @@ repos:
         language: node
         files: ^(src|test)/.*\.(ts|json)$
         additional_dependencies:
-          - prettier@3.10.2
+          - prettier@3.10.3
 
       - id: typecheck
         name: typecheck (tsc --noEmit)
